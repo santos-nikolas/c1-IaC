@@ -1,0 +1,11 @@
+### Terraform ###
+# Local.terraform directories
+**/.terraform/*
+
+# .tfstate files
+*.tfstate
+*.tfstate.*
+
+### key files ###
+# Ignore sensitive key files
+*.pem
